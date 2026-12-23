@@ -31,7 +31,7 @@ docker run --rm \
 
 ## Daily Job Logs
 
-- [Daily Sync Job Logs]()
+- [Daily Sync Job Logs](https://github.com/khashPham/KhashHomeTest/actions)
 
 ## Assistant Screenshot
 
